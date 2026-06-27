@@ -1,0 +1,10 @@
+{
+  "name": "SARCAL - Exam Calendar",
+  "description": "Comprehensive India Government Jobs & Competitive Exams Calendar Tool covering Central and State exams with AI-powered search.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
